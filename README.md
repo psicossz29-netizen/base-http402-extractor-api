@@ -1,4 +1,6 @@
 # Autonomous HTTP 402 Micro-API (Base L2)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-psicossz29-netizen-base-http402-extractor-api-053d4fe8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-psicossz29-netizen-base-http402-extractor-api-053d4fe8)
+
 
 Agente de micro-API autónomo monetizado mediante el protocolo **HTTP 402 (Payment Required)** en la red **Base L2**, orientado al ecosistema de agentes de IA y desarrolladores (B2A).
 
